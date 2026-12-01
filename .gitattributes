@@ -1,1 +1,3 @@
 * text=auto eol=lf
+# Preserve original casebank bytes for source and replay integrity.
+src/**/data/banks/*.json -text -diff
