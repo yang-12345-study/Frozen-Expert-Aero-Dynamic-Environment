@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "domain": "aero",
+  "package": "frozen_expert_aero_env",
+  "observations": [
+    {
+      "variant": "pure",
+      "observation_shape": [
+        38
+      ],
+      "action_shape": [
+        2
+      ]
+    },
+    {
+      "variant": "pn_residual",
+      "observation_shape": [
+        38
+      ],
+      "action_shape": [
+        2
+      ]
+    }
+  ],
+  "english_text_files_checked": 31,
+  "relative_document_links_checked": 11,
+  "wheel_build_and_install": "PASS",
+  "coinstallation_of_both_domain_packages": "PASS",
+  "wheel_contains_only_selected_physical_environment": true,
+  "casebanks": 3,
+  "cases_per_bank": 1000,
+  "historical_hard_initial_references": 1000,
+  "source_integrity": {
+    "status": "PASS",
+    "original_files": 10
+  },
+  "unit_tests_passed": 12,
+  "upstream_trajectory_parity_combinations": 12,
+  "physics_executable_ast_unchanged": true,
+  "wheel_sha256": "4add05ed4291feeff17db7e96c1573ca49bed2b87c435a4b62f1bf72bd265945",
+  "historical_exact_initial_parity_claimed": false,
+  "checked_date": "2026-12-01",
+  "ppo_integration_variants_checked": [
+    "pure",
+    "pn_residual"
+  ],
+  "ppo_steps_per_check": 256
+}

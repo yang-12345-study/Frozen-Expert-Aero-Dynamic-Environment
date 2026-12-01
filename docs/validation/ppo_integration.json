@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "scope": "Short integration checks only; not paper training or evaluation results.",
+  "runs": [
+    {
+      "scope": "integration_example_only_not_paper_training_recipe",
+      "domain": "aero",
+      "variant": "pure",
+      "band": "medium",
+      "seed": 0,
+      "requested_steps": 256,
+      "actual_steps": 256,
+      "normalizer_required": true,
+      "source_verification": {
+        "status": "PASS",
+        "original_files": 10
+      },
+      "runtime": {
+        "numpy": "1.26.0",
+        "torch": "2.12.0+cpu",
+        "gymnasium": "1.2.3",
+        "sb3": "2.8.0"
+      }
+    },
+    {
+      "scope": "integration_example_only_not_paper_training_recipe",
+      "domain": "aero",
+      "variant": "pn_residual",
+      "band": "medium",
+      "seed": 0,
+      "requested_steps": 256,
+      "actual_steps": 256,
+      "normalizer_required": true,
+      "source_verification": {
+        "status": "PASS",
+        "original_files": 10
+      },
+      "runtime": {
+        "numpy": "1.26.0",
+        "torch": "2.12.0+cpu",
+        "gymnasium": "1.2.3",
+        "sb3": "2.8.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frozen-expert-aero-env"
+version = "0.1.0"
+description = "Standalone Aero Dynamic pursuit-evasion environment with Pure and PN residual control"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = ["numpy>=1.26,<2", "gymnasium==1.2.3"]
+
+[project.optional-dependencies]
+train = ["stable-baselines3==2.8.0", "torch>=2.5,<3"]
+test = ["pytest>=8,<9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["frozen_expert_aero_env*"]
+
+[tool.setuptools.package-data]
+frozen_expert_aero_env = ["_frozen/*.py", "_frozen/source/*.py", "_frozen/source/env/3d_aero/*.py", "data/*.json", "data/banks/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

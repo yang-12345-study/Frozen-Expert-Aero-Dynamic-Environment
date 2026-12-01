@@ -1,0 +1,3 @@
+-r requirements-env.txt
+stable-baselines3==2.8.0
+# Install the appropriate CPU or CUDA build of PyTorch separately.

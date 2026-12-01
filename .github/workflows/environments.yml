@@ -1,0 +1,28 @@
+name: Environment validation
+on: [push, pull_request]
+jobs:
+  interface-and-source-parity:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -r requirements-env.txt
+      - run: python -m pip install -e '.[test]'
+      - run: python -m pytest -q
+      - run: python -m frozen_expert_aero_env.verify --output outputs/source_verification.json
+      - run: python examples/rollout.py --variant pure
+      - run: python examples/rollout.py --variant pn_residual
+      - name: Record historical initial-state compatibility
+        id: historical
+        continue-on-error: true
+        run: python -m frozen_expert_aero_env.verify --all-hard-initials --output outputs/historical_initials.json > outputs/historical_initials.log
+      - name: Explain historical runtime differences
+        if: steps.historical.outcome == 'failure'
+        run: echo "Historical initial-state SHA differs on this hosted runtime. This is recorded in the artifact; exact historical parity has not passed. See docs/runtime.md."
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aero-environment-validation
+          path: outputs/

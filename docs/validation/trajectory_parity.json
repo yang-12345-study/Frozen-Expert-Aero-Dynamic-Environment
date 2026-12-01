@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "domain": "aero",
+  "observation_dimension": 38,
+  "control_variants": [
+    "pure",
+    "pn_residual"
+  ],
+  "original_trajectory_parity": true,
+  "combinations_checked": 12,
+  "runtime": "Windows / Python 3.12.10 / NumPy 1.26.0 / Gymnasium 1.2.3",
+  "upstream_commit": "0f23f1acabeed75b31340f4af9efbd8e9ba7d7e4",
+  "physics_executable_ast_unchanged": true,
+  "historical_exact_initial_parity_claimed": false,
+  "checks": [
+    {
+      "variant": "pure",
+      "band": "easy",
+      "mode": "train",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "5e95f642ed13f89fc0d7fbc5f1b84f76c4de72ca94ce83506198369228bcef3d",
+      "trajectory_sha256": "6f77113d79b4041125c266bdf1ef76c6d1add806f63d97e841be30b3bab1ec29",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pure",
+      "band": "easy",
+      "mode": "test",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "17634090c4f417d631cdb0b690607e413620923dcf0bc44152dd653303d3c737",
+      "trajectory_sha256": "dd16cc3a65e6584e3cb5cb02741d6f4e6a223e5c3553daa732390e12042fc973",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pure",
+      "band": "medium",
+      "mode": "train",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "6ab2301e5f4c3e4a4d7b84140fa49f5440eac2445a0dc9ae3f836ab74b3cf88f",
+      "trajectory_sha256": "eb41a49be61e1336289d0d1a4e581dd1e8d8832b398a8b341a997de2251b04dd",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pure",
+      "band": "medium",
+      "mode": "test",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "da468154723f10ee054968309f10c2a2a1bde3928ec758ee07515a55fe6d7664",
+      "trajectory_sha256": "f9abc445a70dccdc10fac60de5d341d66f438e85fe4aa5e0fdc10c57faf9f560",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pure",
+      "band": "hard",
+      "mode": "train",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "4b12fac69e11ab2f449cd9f8c101b77419889def7ed069c580c2a6f12d59f5ed",
+      "trajectory_sha256": "d983ae9b7cc9735c3117ae5aa88f38e96f17c1f8dfd18855c5e057996b9f7d35",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pure",
+      "band": "hard",
+      "mode": "test",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "6f35e0545f86b656ee6135d0b49c97e04cd70a4aaaf6528a9f509fb359a43f7e",
+      "trajectory_sha256": "4332b02854cea6756269e9a0b3c34bdbe89b8ad975d21d48cea7688421072ac0",
+      "historical_initial_sha_matches": true
+    },
+    {
+      "variant": "pn_residual",
+      "band": "easy",
+      "mode": "train",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "5e95f642ed13f89fc0d7fbc5f1b84f76c4de72ca94ce83506198369228bcef3d",
+      "trajectory_sha256": "711fc67625e7f3d83af0bcd0c7e753184af80e68a879dc67b8e683d17992450a",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pn_residual",
+      "band": "easy",
+      "mode": "test",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "17634090c4f417d631cdb0b690607e413620923dcf0bc44152dd653303d3c737",
+      "trajectory_sha256": "09765e81a1ef8af8d653e49e3f3845f62fdf509ddae610ce5d9a64689ca04a39",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pn_residual",
+      "band": "medium",
+      "mode": "train",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "6ab2301e5f4c3e4a4d7b84140fa49f5440eac2445a0dc9ae3f836ab74b3cf88f",
+      "trajectory_sha256": "631a2ac70fc1bf1897328443dba4b23ab589621526d7bbaea1c281fd59bdf1c6",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pn_residual",
+      "band": "medium",
+      "mode": "test",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "da468154723f10ee054968309f10c2a2a1bde3928ec758ee07515a55fe6d7664",
+      "trajectory_sha256": "7d7072139ef65a822a15a1c5ff32d6439a098a7b5e35c6643021a6e6ce39ed9c",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pn_residual",
+      "band": "hard",
+      "mode": "train",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "4b12fac69e11ab2f449cd9f8c101b77419889def7ed069c580c2a6f12d59f5ed",
+      "trajectory_sha256": "8d56a4467eaf492c489c06be39a7d78876f2b6aa9f558fba556ec7fec6ad8789",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pn_residual",
+      "band": "hard",
+      "mode": "test",
+      "observation_dimension": 38,
+      "steps": 48,
+      "initial_sha256": "6f35e0545f86b656ee6135d0b49c97e04cd70a4aaaf6528a9f509fb359a43f7e",
+      "trajectory_sha256": "ebbced64aa77a3ca13097eb2e2f378b4877a13ae8539e6c034fb9a81c9dd80ca",
+      "historical_initial_sha_matches": true
+    }
+  ]
+}

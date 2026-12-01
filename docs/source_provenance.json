@@ -1,0 +1,115 @@
+{
+  "upstream_repository": "https://github.com/yang-12345-study/Frozen-Expert-Switching-and-Rule-Extraction-for-Generalization-in-1v2-Reach-Avoid-Tasks",
+  "upstream_commit": "0f23f1acabeed75b31340f4af9efbd8e9ba7d7e4",
+  "domain": "aero",
+  "files": [
+    {
+      "path": "__init__.py",
+      "source_path": "src/frozen_switching_envs/__init__.py",
+      "original_sha256": "593ed517c4b175cfd474519b9fba6d95f39d31ecb15d7754cb77b64398489413",
+      "shipped_sha256": "593ed517c4b175cfd474519b9fba6d95f39d31ecb15d7754cb77b64398489413",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "_common.py",
+      "source_path": "src/frozen_switching_envs/_common.py",
+      "original_sha256": "3c12592907885ae09ba8731f416da39a43dafc58c54c749df0407256a6cae674",
+      "shipped_sha256": "abc5076e70c9c7c5c449c969605f655fe9b35a365ffd907b7f916b8ac1814674",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "_loader.py",
+      "source_path": "src/frozen_switching_envs/_loader.py",
+      "original_sha256": "459844801bd5efb4658ad2654c8892816f80a74db8a4b2fc1be9e5a0be8f4a6a",
+      "shipped_sha256": "b41324d5e5eb55ed8c977529085fd55a0a4ea846aa689c7cf6700fdb2b1502ef",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "training.py",
+      "source_path": "src/frozen_switching_envs/training.py",
+      "original_sha256": "9c31d74da4215e4e5da375c8195f5ea1c3881e722d367222d6fba1ab59cbf6b0",
+      "shipped_sha256": "6a95fdc460ee78a99ec74638378ed3b6d6383c882f7218159374614620bd9cf9",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "testing.py",
+      "source_path": "src/frozen_switching_envs/testing.py",
+      "original_sha256": "fc970c5f6de0b1be9c41cba921133d651c2b66d07f97ae3ac6884055a82a852a",
+      "shipped_sha256": "2360947d36e123b88ff58301a8e1d4f59f917cb0a16eba2b8c70df1c06f6beae",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "verify.py",
+      "source_path": "src/frozen_switching_envs/verify.py",
+      "original_sha256": "09457667b7ed542273ed59ad45e21b9d9c3c4f9a28f76a2285ba967ef53e5107",
+      "shipped_sha256": "e6364392b69ee78b413f7c10af6174ed9dbf3fb72139d7cea44b271a1f0ecfaa",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "_frozen/pn_control.py",
+      "source_path": "src/frozen_switching_envs/_frozen/pn_control.py",
+      "original_sha256": "65294028f2c58b07b93acd59c79f3b88247af2af399cf5e3c532f989b02e0f13",
+      "shipped_sha256": "65294028f2c58b07b93acd59c79f3b88247af2af399cf5e3c532f989b02e0f13",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "_frozen/audit_utils.py",
+      "source_path": "src/frozen_switching_envs/_frozen/audit_utils.py",
+      "original_sha256": "5814cc4aeaab4b54de3be216c64676a3fb344847edb9ed1b8b13b9c85141e080",
+      "shipped_sha256": "5814cc4aeaab4b54de3be216c64676a3fb344847edb9ed1b8b13b9c85141e080",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "_frozen/external_env.py",
+      "source_path": "src/frozen_switching_envs/_frozen/external_env.py",
+      "original_sha256": "433feff114856d206fdc15834a2877cf89615c68af48a04f7f46e5a4d44370a3",
+      "shipped_sha256": "433feff114856d206fdc15834a2877cf89615c68af48a04f7f46e5a4d44370a3",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "_frozen/reward_trace.py",
+      "source_path": "src/frozen_switching_envs/_frozen/reward_trace.py",
+      "original_sha256": "6f612272c6ee18fe898e5ce4b601784415efb743c4f37c1d3c86d32001df2dfd",
+      "shipped_sha256": "6f612272c6ee18fe898e5ce4b601784415efb743c4f37c1d3c86d32001df2dfd",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "_frozen/source/sns_base_env.py",
+      "source_path": "src/frozen_switching_envs/_frozen/source/sns_base_env.py",
+      "original_sha256": "76ee6433b78a81365da59c5ac2d8238c1b5fe914d6b6533ed9aa7fdf429ca4a9",
+      "shipped_sha256": "8174e32873a610c90061e24a291643b86ab4924c1f66ebf8d3e1fb14aa9ddcea",
+      "physics_executable_ast_unchanged": null
+    },
+    {
+      "path": "_frozen/source/env/3d_aero/model1_pursuit_evasion_gym_3d_pure_rl_aero_h2500_aligned.py",
+      "source_path": "src/frozen_switching_envs/_frozen/source/env/3d_aero/model1_pursuit_evasion_gym_3d_pure_rl_aero_h2500_aligned.py",
+      "original_sha256": "f8574961a19ff1b9f39f8e6c3e8aece6b33c58b2f86ea671b1fa43ce66a4c0fe",
+      "shipped_sha256": "9a1f8593e6ab1e80dab424b34379f8fa68f24b1e075955a089d8345908e2228f",
+      "physics_executable_ast_unchanged": true
+    },
+    {
+      "path": "data/banks/common_aero_easy.json",
+      "original_sha256": "838f3d9f76325af46edbe5df985e052124c14003a5d8c1aec3d2318bad2a7db0",
+      "shipped_sha256": "838f3d9f76325af46edbe5df985e052124c14003a5d8c1aec3d2318bad2a7db0",
+      "byte_identical": true
+    },
+    {
+      "path": "data/banks/common_aero_medium.json",
+      "original_sha256": "47787dbf71e71b4de0ac5e6d2cab12bbb68cd6c8561457a4db9ad4d709f22d77",
+      "shipped_sha256": "47787dbf71e71b4de0ac5e6d2cab12bbb68cd6c8561457a4db9ad4d709f22d77",
+      "byte_identical": true
+    },
+    {
+      "path": "data/banks/common_aero_hard.json",
+      "original_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "shipped_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "byte_identical": true
+    },
+    {
+      "path": "data/banks/aero_initial_reference.json",
+      "original_sha256": "3b95b820632398c32ab33161717889f5720b5cff4f48084acaff1ad54405c6a6",
+      "shipped_sha256": "3b95b820632398c32ab33161717889f5720b5cff4f48084acaff1ad54405c6a6",
+      "byte_identical": true
+    }
+  ]
+}
