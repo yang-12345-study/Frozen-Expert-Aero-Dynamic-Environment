@@ -39,7 +39,7 @@ finally:
     env.close()
 ```
 
-Use `variant="pure"` for direct complete actions or `variant="pn_residual"` for PN plus a scaled learned residual. Training uses the original aggressive shaping for Pure and cautious shaping for residual control. New independent comparisons default to Medium; reproducing the historical Easy-trained experts requires explicitly setting `band="easy"`.
+Use `variant="pure"` for direct complete actions or `variant="pn_residual"` for PN plus a scaled learned residual. Both training interfaces use the same Pure (aggressive) reward weights; only the action parameterization differs. New independent comparisons default to Medium; the historical experts used Easy. Historical weights and results must be interpreted with their archived original training recipe.
 
 Each training reset advances the scenario sampler. `scenario_seed` controls that sampler; `reset(seed=...)` seeds the base reset stream. Preserve both seeds and the full configuration for reproducibility. Observations and rewards are returned without a running normalizer.
 
@@ -103,4 +103,4 @@ python -m frozen_expert_aero_env.verify
 python -m frozen_expert_aero_env.verify --all-hard-initials --output outputs/initials.json
 ```
 
-The CI requires interface/source parity tests and records historical hash compatibility separately as an artifact. A successful interface job does not imply that historical hashes matched. The original physics arithmetic is retained; English comment/docstring edits are recorded in the provenance manifest. Casebanks and initial references retain their original bytes.
+The CI requires interface/source parity tests and records historical hash compatibility separately as an artifact. A successful interface job does not imply that historical hashes matched. The original physics arithmetic is retained; source adaptations are described by the provenance manifest. Casebanks and initial references retain their original bytes.

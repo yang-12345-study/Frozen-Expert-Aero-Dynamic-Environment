@@ -6,12 +6,12 @@ def make_training_env(domain="aero", variant="pure", *, band="medium", scenario_
     """Create an unnormalized Gymnasium environment; Medium is explicit default.
 
     Pure uses the original aggressive reward and direct complete action.
-    PN residual uses the original cautious reward and external PN composition.
+    PN residual uses the same Pure reward and external PN composition.
     Original frozen-expert reproduction explicitly passes band='easy'.
     Each reset advances the scenario RNG; reset(seed=...) seeds base reset only.
     """
     validate(domain, variant, band)
     source = load_original("scenario")
-    reward_variant = "pure" if variant == "pure" else "residual"
+    reward_variant = "pure"
     env = source.make_env(domain, reward_variant, band, seed=int(scenario_seed))
     return CompleteActionEnv(env, domain, variant)

@@ -3,7 +3,7 @@
   "domain": "aero",
   "purpose": "Integrity manifest for the English standalone domain release.",
   "original_files_unchanged": false,
-  "changes": "Physics comments and docstrings translated to English; executable physics AST unchanged. Package imports, domain defaults, and source paths adapted for standalone delivery. Casebanks and historical initial references are byte-identical.",
+  "changes": "Current Pure and PN residual training use the same Pure reward. PN action composition and physics are retained. Casebanks and historical initial references are unchanged.",
   "frozen_files": [
     {
       "path": "_frozen/audit_utils.py",
@@ -32,8 +32,9 @@
     },
     {
       "path": "_frozen/source/sns_base_env.py",
-      "bytes": 8162,
-      "sha256": "8174e32873a610c90061e24a291643b86ab4924c1f66ebf8d3e1fb14aa9ddcea"
+      "bytes": 7652,
+      "sha256": "342742a817bd82628d2353b774294cdb1df8236fc3574b53f3983664af93d418",
+      "byte_identical": false
     },
     {
       "path": "data/banks/aero_initial_reference.json",

@@ -1,7 +1,7 @@
 """Retrain base experts (2026-11-04). Four models: {3d,aero} x {pure,residual}.
 HARD CONSTRAINTS: same PPO, same network, same ENV physics/action/obs/difficulty.
-ONLY reward weights (+ aux loss, elsewhere) differ. Complementarity comes from
-the aggressive(pure) vs cautious(residual) reward trade-off.
+Pure and residual action interfaces use identical reward weights.
+The residual interface combines learned residual actions with external PN.
 
 This module: reward-weight variants + Easy/Med/Hard scenario sampler + an env
 wrapper that injects the sampled scenario geometry after the base reset.
@@ -37,29 +37,22 @@ def _load_env_cls(domain):
 
 
 def make_params(domain, variant):
-    """variant: 'pure'(aggressive) | 'residual'(cautious) | 'base'(shared stage-1).
-    Terminal R_GOAL/R_CAUGHT kept IDENTICAL & dominant (anti-collapse). Only the
-    bounded shaping weights differ."""
+    """variant: 'pure' or 'residual' (shared Pure reward), or 'base' (stage-1 defaults).
+    Terminal and shaping reward weights are identical for Pure and residual.
+    The base stage retains its own default shaping weights."""
     Env, Params, H0 = _load_env_cls(domain)
     p = Params()
     # --- shared, dominant terminal signal (DO NOT diverge) ---
     # R_GOAL / R_CAUGHT / R_OOB / R_TIMEOUT left at class defaults for all variants.
     if variant == "base":
         return p  # stage-1: untouched defaults, both models learn to reach goal
-    if variant == "pure":        # AGGRESSIVE: reward fast arrival, de-emphasize danger
+    if variant in ("pure", "residual"):  # Shared Pure reward for both action interfaces.
         p.progress_w   = 2.4     # (default 1.5) push toward goal harder
         p.goal_time_w  = 1500.0  # (default 1000) bigger speed bonus
         p.align_w      = 1.1     # (default 0.8) stay pointed at goal
         p.danger_w     = 0.4     # (default 1.0) care less about threat
         p.safety_w     = 0.10    # (default 0.25) care less about distance to pursuer
         p.step_cost    = 0.08    # (default 0.05) punish dithering more
-    elif variant == "residual":  # CAUTIOUS: reward survival/separation, arrival secondary
-        p.progress_w   = 0.8     # (default 1.5) less goal-rush
-        p.goal_time_w  = 500.0   # (default 1000) weaker speed pressure
-        p.danger_w     = 2.2     # (default 1.0) strong evade incentive
-        p.safety_w     = 0.55    # (default 0.25) reward keeping distance
-        p.danger_dist_penalty_w = 1.1  # (default 0.5) stronger in-danger penalty
-        p.step_cost    = 0.03    # (default 0.05) tolerate longer evasive routes
     else:
         raise ValueError(variant)
     return p
@@ -108,7 +101,7 @@ def _los(domain, v):
 
 
 def make_env(domain, variant, band, seed=0, fixed_scenario=None):
-    """Build one training/eval env: identical physics, variant-specific reward
+    """Build one training/eval env: identical physics and shared Pure reward
     weights, scenario geometry injected from `band` (or a fixed dict for eval)."""
     import gymnasium as gym
     Env, Params, H0 = _load_env_cls(domain)

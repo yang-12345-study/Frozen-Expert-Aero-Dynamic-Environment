@@ -28,7 +28,7 @@
       "path": "training.py",
       "source_path": "src/frozen_switching_envs/training.py",
       "original_sha256": "9c31d74da4215e4e5da375c8195f5ea1c3881e722d367222d6fba1ab59cbf6b0",
-      "shipped_sha256": "6a95fdc460ee78a99ec74638378ed3b6d6383c882f7218159374614620bd9cf9",
+      "shipped_sha256": "3a09f09c7bbe34f81625b245d6f51603311188fee0d961a9dfcf13f62767b1c4",
       "physics_executable_ast_unchanged": null
     },
     {
@@ -77,7 +77,7 @@
       "path": "_frozen/source/sns_base_env.py",
       "source_path": "src/frozen_switching_envs/_frozen/source/sns_base_env.py",
       "original_sha256": "76ee6433b78a81365da59c5ac2d8238c1b5fe914d6b6533ed9aa7fdf429ca4a9",
-      "shipped_sha256": "8174e32873a610c90061e24a291643b86ab4924c1f66ebf8d3e1fb14aa9ddcea",
+      "shipped_sha256": "342742a817bd82628d2353b774294cdb1df8236fc3574b53f3983664af93d418",
       "physics_executable_ast_unchanged": null
     },
     {
@@ -111,5 +111,6 @@
       "shipped_sha256": "3b95b820632398c32ab33161717889f5720b5cff4f48084acaff1ad54405c6a6",
       "byte_identical": true
     }
-  ]
+  ],
+  "current_training_reward": "Pure reward shared by Pure and PN residual action interfaces."
 }

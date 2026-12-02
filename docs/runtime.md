@@ -8,6 +8,6 @@ Historical reference cases were generated on a specific Linux numerical runtime.
 
 CI makes source integrity and real-trajectory parity mandatory. It also executes all 1,000 historical Hard initial checks, preserving the report and process outcome as an informational compatibility diagnostic. That diagnostic may fail on a hosted runner; a green interface job is not a claim that the historical hashes passed.
 
-Historical frozen experts used Easy. New independent Pure/residual comparisons use Medium by default. Training reward shaping differs between Pure and residual; test reward is shared Pure shaping. The environment returns raw scaled observations; trained models must use their matching running normalizer.
+Historical frozen experts used Easy. New independent Pure/residual comparisons use Medium by default. Training and testing both use shared Pure reward weights for the Pure and PN residual action interfaces. The environment returns raw scaled observations; trained models must use their matching running normalizer.
 
 No GPU, pretrained checkpoint, private server path, selector, or switching policy is required to install or run this environment. The base simulator has no graphical renderer.
